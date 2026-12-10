@@ -1,5 +1,7 @@
 # Blog Backend
 
+**Live:** API at [blog-backend-gamma-ten.vercel.app](https://blog-backend-gamma-ten.vercel.app)
+
 **REST API for a personal developer blog: JWT-protected post management, SEO-friendly slugs, a newsletter list and automatic email notifications for new posts.**
 
 ![Node.js](https://img.shields.io/badge/Node.js-Express_4-339933?logo=nodedotjs&logoColor=white)
